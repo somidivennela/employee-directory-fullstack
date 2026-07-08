@@ -1,0 +1,197 @@
+import type {
+  Employee,
+  Course,
+  Certification,
+  TimesheetEntry,
+  LeaveRequest,
+  LeaveBalance,
+} from "../types";
+
+export const sampleEmployees: Employee[] = [
+  {
+    id: "1",
+    name: "vennela somidi",
+    email: "vennela.somidi@crentokil-initial.com",
+    department: "Rentokil",
+    position: "Consultant",
+    joinDate: "2019-09-18",
+    status: "Active",
+  },
+  {
+    id: "2",
+    name: "Prasanna Dasari",
+    email: "Prasanna.Dasari@rentokil-initial.com",
+    department: "Rentokil",
+    position: "Consultant",
+    joinDate: "2019-07-01",
+    status: "Active",
+  },
+  {
+    id: "3",
+    name: "Mike Johnson",
+    email: "mike.johnson@company.com",
+    department: "Engineering",
+    position: "DevOps Engineer",
+    joinDate: "2021-01-20",
+    status: "Active",
+  },
+  {
+    id: "4",
+    name: "Sarah Williams",
+    email: "sarah.williams@company.com",
+    department: "Marketing",
+    position: "Marketing Manager",
+    joinDate: "2020-09-10",
+    status: "On Leave",
+  },
+];
+
+export const sampleCourses: Course[] = [
+  {
+    id: "c1",
+    employeeId: "1",
+    courseName: "Advanced React Patterns",
+    provider: "Frontend Masters",
+    status: "Completed",
+    startDate: "2023-11-01",
+    completionDate: "2023-12-15",
+  },
+  {
+    id: "c2",
+    employeeId: "1",
+    courseName: "TypeScript Advanced",
+    provider: "Udemy",
+    status: "In Progress",
+    startDate: "2024-01-05",
+  },
+  {
+    id: "c3",
+    employeeId: "2",
+    courseName: "Product Management Fundamentals",
+    provider: "Coursera",
+    status: "Completed",
+    startDate: "2023-10-01",
+    completionDate: "2023-11-30",
+  },
+  {
+    id: "c4",
+    employeeId: "3",
+    courseName: "Kubernetes Administration",
+    provider: "Linux Academy",
+    status: "In Progress",
+    startDate: "2024-01-10",
+  },
+];
+
+export const sampleCertifications: Certification[] = [
+  {
+    id: "cert1",
+    employeeId: "1",
+    certificationName: "AWS Certified Solutions Architect",
+    issuingOrganization: "Amazon Web Services",
+    issueDate: "2023-06-15",
+    expiryDate: "2026-06-15",
+    credentialId: "AWS-CSA-123456",
+  },
+  {
+    id: "cert2",
+    employeeId: "3",
+    certificationName: "Certified Kubernetes Administrator",
+    issuingOrganization: "Cloud Native Computing Foundation",
+    issueDate: "2023-08-20",
+    expiryDate: "2026-08-20",
+    credentialId: "CKA-789012",
+  },
+  {
+    id: "cert3",
+    employeeId: "2",
+    certificationName: "Certified Scrum Product Owner",
+    issuingOrganization: "Scrum Alliance",
+    issueDate: "2023-03-10",
+    expiryDate: "2025-03-10",
+    credentialId: "CSPO-345678",
+  },
+];
+
+export const sampleTimesheets: TimesheetEntry[] = [
+  {
+    id: "t1",
+    employeeId: "1",
+    date: "2024-01-15",
+    project: "Customer Portal Redesign",
+    hoursWorked: 8,
+    description: "Implemented user authentication module",
+    status: "Approved",
+  },
+  {
+    id: "t2",
+    employeeId: "1",
+    date: "2024-01-16",
+    project: "Customer Portal Redesign",
+    hoursWorked: 7.5,
+    description: "Fixed responsive layout issues",
+    status: "Submitted",
+  },
+  {
+    id: "t3",
+    employeeId: "2",
+    date: "2024-01-15",
+    project: "Mobile App Launch",
+    hoursWorked: 8,
+    description: "Product roadmap planning and stakeholder meetings",
+    status: "Approved",
+  },
+  {
+    id: "t4",
+    employeeId: "3",
+    date: "2024-01-15",
+    project: "Infrastructure Upgrade",
+    hoursWorked: 9,
+    description: "Migrated services to Kubernetes cluster",
+    status: "Approved",
+  },
+];
+
+export const sampleLeaveRequests: LeaveRequest[] = [
+  {
+    id: "l1",
+    employeeId: "1",
+    leaveType: "Vacation",
+    startDate: "2024-02-10",
+    endDate: "2024-02-14",
+    days: 5,
+    reason: "Family vacation",
+    status: "Approved",
+    approvedBy: "Manager",
+    approvedDate: "2024-01-20",
+  },
+  {
+    id: "l2",
+    employeeId: "4",
+    leaveType: "Sick",
+    startDate: "2024-01-18",
+    endDate: "2024-01-22",
+    days: 5,
+    reason: "Medical appointment and recovery",
+    status: "Approved",
+    approvedBy: "Manager",
+    approvedDate: "2024-01-18",
+  },
+  {
+    id: "l3",
+    employeeId: "2",
+    leaveType: "Personal",
+    startDate: "2024-02-05",
+    endDate: "2024-02-05",
+    days: 1,
+    reason: "Personal matters",
+    status: "Pending",
+  },
+];
+
+export const sampleLeaveBalances: LeaveBalance[] = [
+  { employeeId: "1", vacation: 10, sick: 10, personal: 5 },
+  { employeeId: "2", vacation: 14, sick: 10, personal: 4 },
+  { employeeId: "3", vacation: 15, sick: 10, personal: 5 },
+  { employeeId: "4", vacation: 12, sick: 5, personal: 5 },
+];

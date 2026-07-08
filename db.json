@@ -1,0 +1,32 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "email": "john.doe@company.com",
+      "department": "Engineering",
+      "position": "Senior Software Engineer",
+      "joinDate": "2020-03-15",
+      "status": "Active"
+    },
+    {
+      "id": "3",
+      "name": "Mike Johnson",
+      "email": "mike.johnson@company.com",
+      "department": "Engineering",
+      "position": "DevOps Engineer",
+      "joinDate": "2021-01-20",
+      "status": "Active"
+    },
+    {
+      "id": "t63hXM1zvJs",
+      "name": "vennela",
+      "email": "venny@gmail.com",
+      "department": "dev",
+      "position": "developer",
+      "joinDate": "275760-09-06",
+      "status": "Active"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
