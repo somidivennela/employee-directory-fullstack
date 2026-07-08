@@ -70,19 +70,6 @@ export default function Layout({ children }: LayoutProps) {
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
         {children}
       </main>
-
-      {/* Footer */}
-      <footer className="bg-white border-t border-gray-200 mt-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-          <div className="flex justify-center">
-            <p className="text-xs sm:text-sm font-bold px-2 sm:px-3 py-1 rounded-md shadow-lg border-l-4 border-purple-light animate-pulse">
-              <span className="icon-gradient-purple">
-                ✨ Built by HCL Leona - Vibe coding Agent from HCL Software
-              </span>
-            </p>
-          </div>
-        </div>
-      </footer>
     </div>
   );
 }
